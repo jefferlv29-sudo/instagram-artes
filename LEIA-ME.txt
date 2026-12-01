@@ -1,0 +1,1 @@
+Ramo temporário usado para publicar o site no Netlify (30/11/2026). Pode ser apagado.
